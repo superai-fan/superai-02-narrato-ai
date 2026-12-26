@@ -1,0 +1,11 @@
+{
+  "appId": "studio.superai.filmnarrator",
+  "productName": "SuperAI FilmNarrator Studio",
+  "directories": { "output": "release/electron" },
+  "extraMetadata": { "main": "desktop/electron-main.cjs" },
+  "asar": true,
+  "files": ["desktop/electron-main.cjs", "dist/**/*", "!**/*.map", "!**/.env*"],
+  "win": { "target": ["nsis"] },
+  "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true },
+  "mac": { "target": ["dmg"], "category": "public.app-category.video" }
+}

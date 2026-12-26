@@ -1,0 +1,17 @@
+{
+  "name": "narrato-studio-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "build": "node node_modules/typescript/bin/tsc",
+    "start": "node dist/bridge/src/index.js",
+    "test": "node node_modules/vitest/vitest.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.0",
+    "typescript": "~5.7.3",
+    "vitest": "5.1.2"
+  }
+}
